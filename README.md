@@ -1,6 +1,4 @@
-# Steph's Mac Terminal Setup Guide
-
-*Made with love by Jed*
+# Lucas' Mac Terminal Setup Guide
 
 A step-by-step guide to get your terminal looking pretty and set up with Claude Code + Railway.
 
@@ -44,7 +42,7 @@ brew install git
 Tell git who you are (use your GitHub email):
 
 ```bash
-git config --global user.name "Steph"
+git config --global user.name "Lucas"
 git config --global user.email "your-email@example.com"
 ```
 
@@ -84,11 +82,11 @@ These are config files that make your terminal and vim look nice.
 
 ```bash
 # Clone the repo
-git clone https://github.com/JedIV/steph-dotfiles.git ~/steph-dotfiles
+git clone https://github.com/JedIV/lucas-dotfiles.git ~/lucas-dotfiles
 
 # Copy the config files to your home directory
-cp ~/steph-dotfiles/.zshrc ~/.zshrc
-cp ~/steph-dotfiles/.vimrc ~/.vimrc
+cp ~/lucas-dotfiles/.zshrc ~/.zshrc
+cp ~/lucas-dotfiles/.vimrc ~/.vimrc
 
 # Reload your shell
 source ~/.zshrc
